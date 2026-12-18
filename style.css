@@ -1,321 +1,459 @@
+/* ОСНОВНЫЕ НАСТРОЙКИ */
+
 * {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
 }
 
+html {
+    scroll-behavior: smooth;
+}
+
 body {
-    font-family: "Bodoni Moda", serif;
-    background-color: #00382c;
-    color: #cccccc;
-    line-height: 1.6;
+    background: #EAF2F0;
+    color: #244B50;
+    font-family: 'Manrope', sans-serif;
 }
 
-h1, h2, h3 {
-    font-family: "Manrope", sans-serif;
+a {
+    text-decoration: none;
+    color: inherit;
 }
-header {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    padding:  22px 60px;
-     position: fixed;
+
+
+/* ОБЩАЯ СТРУКТУРА */
+
+.page-layout {
+    display: grid;
+    grid-template-columns: 320px minmax(0, 1fr);
+    min-height: 100vh;
+}
+
+
+/* ЛЕВАЯ ПАНЕЛЬ */
+
+.sidebar {
+    background: #DCE9E6;
+    padding: 45px 30px;
+    min-height: 100vh;
+    position: sticky;
     top: 0;
-    left: 0;
+    height: 100vh;
+    overflow-y: auto;
+}
+
+.profile {
+    text-align: center;
+    margin-bottom: 45px;
+}
+
+.profile-photo {
     width: 100%;
-
-    z-index: 1000;
-
-    background-color: #00382c;
-    border-bottom: 1px solid rgba(204, 204, 204, 0.2);
+    max-width: 220px;
+    aspect-ratio: 1 / 1;
+    margin: 0 auto 28px;
+    overflow: hidden;
+    border-radius: 10px;
+    border: 1px solid #C4D6D2;
 }
 
-.logo {
-   font-family: "Manrope", sans-serif; 
-    font-size: 18px; 
-    font-weight: 500; 
-    letter-spacing: 4px; 
+.profile-photo img {
+    width: 100%;
+    height: 100%;
+    display: block;
+    object-fit: cover;
+    object-position: center;
 }
-.logo {
-    font-family: "Manrope", sans-serif;
-    font-size: 22px;
+
+.profile h2 {
+    font-family: 'Manrope', sans-serif;
+    font-size: 24px;
     font-weight: 600;
-    letter-spacing: 3px;
-    color: #cccccc;
-    text-decoration: none;
-}
-nav {
-    display: flex;
-    gap: 30px;
+    color: #244B50;
+    margin-bottom: 14px;
+    letter-spacing: -0.5px;
 }
 
-nav a {
-    color: #cccccc;
-    text-decoration: none;
+.profile-description {
+    font-family: 'Manrope', sans-serif;
+    font-size: 13px;
+    line-height: 1.8;
+    color: #587477;
+    max-width: 260px;
+    margin: 0 auto;
+}
+
+/* РАЗДЕЛЫ ЛЕВОЙ ПАНЕЛИ */
+
+.sidebar-section {
+    margin-top: 45px;
+}
+
+.sidebar-title {
+    font-family: 'Manrope', sans-serif;
     font-size: 14px;
+    font-weight: 700;
+    color: #244B50;
+    letter-spacing: 0.2px;
+    margin-bottom: 18px;
 }
-nav a {
-    color: #cccccc;
-    text-decoration: none;
+
+
+/* НАВИЧКИ */
+.skills {
+    margin-top: 35px;
+    padding-top: 25px;
+    border-top: 1px solid #C4D6D2;
+}
+
+/* ЗАГОЛОВОК */
+.sidebar-title {
+    font-family: 'Manrope', sans-serif;
     font-size: 15px;
-    transition: 0.3s;
+    font-weight: 700;
+    color: #244B50;
+    margin-bottom: 18px;
 }
 
-nav a:hover {
-    color: #ffffff;
+/* СЕТКА НАВЫКОВ */
+.skills-list {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 9px;
 }
 
-.hero {
-     min-height: 100vh;
+/* КАРТОЧКА НАВЫКА */
+.skill {
     display: flex;
+    justify-content: center;
     align-items: center;
-    padding: 120px 10% 80px;
+    min-height: 42px;
+    padding: 8px;
+    background: #EAF2F0;
+    border: 1px solid #C4D6D2;
+    border-radius: 3px;
+    font-family: 'Manrope', sans-serif;
+    font-size: 11px;
+    color: #355C60;
+    text-align: center;
+    transition: background 0.3s ease, color 0.3s ease;
 }
 
-.hero-text {
-    max-width: 900px;
+/* ЭФФЕКТ ПРИ НАВЕДЕНИИ */
+.skill:hover {
+    background: #789392;
+    color: #FFFFFF;
 }
+
+/* СЕТКА НАВЫКОВ */
+.skills-list {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 9px;
+}
+
+/* КАРТОЧКА НАВЫКА */
+.skill {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 42px;
+    padding: 8px;
+    background: #EAF2F0;
+    border: 1px solid #C4D6D2;
+    border-radius: 3px;
+    font-family: 'Manrope', sans-serif;
+    font-size: 11px;
+    color: #355C60;
+    text-align: center;
+    transition: background 0.3s ease, color 0.3s ease;
+}
+
+/* ЭФФЕКТ ПРИ НАВЕДЕНИИ */
+.skill:hover {
+    background: #789392;
+    color: #FFFFFF;
+}
+
+
+/* КОНТАКТЫ */
+
+.contact-links {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.contact-links a {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    font-size: 12px;
+    overflow-wrap: anywhere;
+    transition: opacity 0.3s;
+}
+
+.contact-links a:hover {
+    opacity: 0.6;
+}
+
+.contact-label {
+    font-size: 9px;
+    letter-spacing: 2px;
+    color: #789392;
+}
+
+
+/* ПРАВАЯ ЧАСТЬ */
+
+.main-content {
+    min-width: 0;
+    padding: 0 65px;
+}
+
+
+/* ШАПКА */
+
+.site-header {
+min-height: 100px;
+display: flex;
+justify-content: space-between;
+align-items: center;
+border-bottom: 1px solid #C4D6D2;
+position: sticky;
+top: 0;
+z-index: 100;
+background: #EAF2F0;
+padding: 0 25px;
+}
+
+.logo {
+font-family: 'Bodoni Moda', serif;
+font-size: 28px;
+font-weight: 500;
+letter-spacing: 3.5px;
+color: #244B50;
+text-decoration: none;
+}
+
+.header-caption {
+font-family: 'Manrope', sans-serif;
+font-size: 9px;
+font-weight: 600;
+letter-spacing: 2.5px;
+color: #789392;
+}
+
+
+/* ПЕРШИЙ ЕКРАН */
+
+.intro {
+    padding: 85px 0 90px;
+    border-bottom: 1px solid #C4D6D2;
+}
+
+/* МАЛЕНЬКИЙ ЗАГОЛОВОК */
 
 .small-title {
-    font-size: 14px;
-    letter-spacing: 4px;
-    margin-bottom: 25px;
-    color: #cccccc;
+    font-family: 'Manrope', sans-serif;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 2.5px;
+    color: #789392;
+    margin-bottom: 30px;
 }
 
-.hero h1 {
-     font-size: 76px;
-    line-height: 1.05;
-    font-weight: 500;
-    letter-spacing: -2px;
+/* ГОЛОВНИЙ ЗАГОЛОВОК */
+
+.intro h1 {
     max-width: 900px;
-    margin-bottom: 35px;
-}
-
-.hero-text > p:not(.small-title) {
-     max-width: 560px;
-    font-size: 17px;
-    line-height: 1.7;
-    margin-bottom: 35px;
-    opacity: 0.75;
-}
-.button {
-    display: inline-block;
-
-    padding: 14px 28px;
-
-    border: 1px solid rgba(204, 204, 204, 0.7);
-    color: #cccccc;
-    background-color: transparent;
-
-    text-decoration: none;
-    font-family: "Manrope", sans-serif;
-    font-size: 13px;
+    font-family: 'Bodoni Moda', serif;
+    font-size: clamp(46px, 5.5vw, 78px);
     font-weight: 500;
-    letter-spacing: 0.5px;
-
-    transition: 0.3s ease;
-}
-.button:hover {
-    background-color: #cccccc;
-    color: #00382c;
-    border-color: #cccccc;
-}
-.about {
-    padding: 120px 10%;
-    border-top: 1px solid rgba(204, 204, 204, 0.2);
+    line-height: 1.08;
+    letter-spacing: -1.5px;
+    color: #244B50;
+    margin-bottom: 45px;
 }
 
-.about h2 {
-    font-size: 52px; 
-    font-weight: 500; 
-    margin-bottom: 50px;
+/* НИЖНЯ ЧАСТИНА */
+
+.intro-bottom {
+    display: flex;
+    align-items: flex-start;
+    gap: 35px;
+    max-width: 850px;
 }
 
-.about p {
-     max-width: 800px; 
-    font-size: 20px; 
-    line-height: 1.8;
-    opacity: 0.75;
+/* ДЕКОРАТИВНА ЛІНІЯ */
+
+.intro-line {
+    width: 65px;
+    height: 1px;
+    background: #789392;
+    margin-top: 12px;
+    flex-shrink: 0;
 }
-.about::before {
-    display: block;
-    font-family: "Manrope", sans-serif;
-    font-size: 12px;
-    letter-spacing: 3px;
-    margin-bottom: 20px;
-    opacity: 0.5;
+
+/* ОПИС */
+
+.intro-description {
+    max-width: 600px;
+    font-family: 'Manrope', sans-serif;
+    font-size: 14px;
+    line-height: 2;
+    color: #587477;
+    margin: 0;
 }
+
+
+/* ЗАГОЛОВОК ПОРТФОЛІО */
 .portfolio {
-    padding: 120px 10%;
-    border-top: 1px solid rgba(204, 204, 204, 0.2);
+    padding: 65px 0 80px;
 }
 
-.portfolio h2 {
+.portfolio-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    margin-bottom: 35px;
+}
+
+.portfolio-heading .small-title {
+    margin-bottom: 10px;
+}
+
+.portfolio-heading h2 {
+    font-family: 'Bodoni Moda', serif;
     font-size: 42px;
     font-weight: 500;
-    margin-bottom: 50px;
-}
-.portfolio-categories {
-    display: flex;
-    gap: 25px;
-    margin-bottom: 50px;
+    color: #244B50;
+    margin-top: 8px;
 }
 
-.portfolio-categories button {
-    background: none;
-    border: none;
-    color: #cccccc;
-    font-family: "Manrope", sans-serif;
-    font-size: 14px;
-    cursor: pointer;
-    padding: 0;
-    opacity: 0.6;
-    transition: 0.3s;
+.portfolio-count {
+    font-family: 'Manrope', sans-serif;
+    font-size: 10px;
+    letter-spacing: 1.5px;
+    color: #789392;
+    padding-bottom: 8px;
 }
 
-.portfolio-categories button:hover {
-    opacity: 1;
-}
+
+/* СЕТКА ПРОЄКТІВ */
+
 .portfolio-grid {
-    display: grid;
-    grid-template-columns: repeat(4, minmax(0, 1fr));
-    gap: 40px 25px;
-    align-items: start;
+display: grid;
+grid-template-columns: repeat(5, minmax(0, 1fr));
+gap: 45px 25px;
+}
+
+.project {
+display: block;
+min-width: 0;
+text-decoration: none;
+color: inherit;
 }
 
 .project-image {
-    width: 100%;
-    border: 1px solid rgba(204, 204, 204, 0.2);
-    background-color: #06483b;
     position: relative;
-    overflow: hidden;
-    cursor: pointer;
-}
-
-.project-horizontal .project-image {
-    aspect-ratio: 841 / 594;
-}
-.project-horizontal {
-    grid-column: auto;
     width: 100%;
-    margin: 0;
+    overflow: hidden;
+    background: #DCE9E6;
+    border-radius: 8px;
+    border: 1px solid transparent;
+    transition: border-color 0.3s ease, box-shadow 0.3s ease;
 }
-.project-vertical .project-image {
-    aspect-ratio: 594 / 841;
+.project:hover .project-image {
+    border-color: #789392;
+    box-shadow: 0 5px 18px rgba(36, 75, 80, 0.08);
 }
 
 .project-image img {
-    width: 100%;
-    height: 100%;
-    object-fit: contain;
-    display: block;
-    transition: 0.4s ease;
+display: block;
+width: 100%;
+height: 100%;
+object-fit: contain;
+transition: transform 0.5s ease;
+}
+
+.project-vertical .project-image {
+aspect-ratio: 594 / 841;
+}
+
+.project-horizontal .project-image {
+aspect-ratio: 841 / 594;
+}
+
+.project:hover .project-image img {
+    transform: scale(1.04);
 }
 
 .project-image span {
     position: absolute;
-    top: 50%;
-    left: 50%;
-    transform: translate(-50%, -50%);
-    
-    font-family: "Manrope", sans-serif;
-    font-size: 14px;
-    letter-spacing: 1px;
-    
-    color: #ffffff;
+    left: 12px;
+    bottom: 12px;
+    padding: 9px 13px;
+    background: #EAF2F0;
+    color: #244B50;
+    font-family: 'Manrope', sans-serif;
+    font-size: 11px;
+    border-radius: 4px;
     opacity: 0;
-    transition: 0.3s ease;
-    z-index: 2;
-}
-.project-image img {
-    transition: transform 0.5s ease, opacity 0.5s ease;
-}
-
-.project:hover .project-image img {
-    transform: scale(1.02);
-    opacity: 0.45;
-}
-
-.project-image span {
-    transition: opacity 0.4s ease, transform 0.4s ease;
+    transform: translateY(8px);
+    transition: all 0.3s ease;
 }
 
 .project:hover .project-image span {
     opacity: 1;
-    transform: translate(-50%, -50%);
+    transform: translateY(0);
 }
+
 .project-info {
-    padding-top: 12px;
-    color: #cccccc;
+    padding-top: 15px;
 }
 
 .project-info h3 {
-    font-family: "Manrope", sans-serif;
-    font-size: 14px;
-    font-weight: 500;
-    line-height: 1.3;
-    margin: 0;
-    color: #cccccc;
+    font-family: 'Manrope', sans-serif;
+    font-size: 13px;
+    font-weight: 600;
+    line-height: 1.6;
+    color: #244B50;
+    transition: color 0.3s ease;
 }
 
-.project {
-    color: #cccccc;
-    text-decoration: none;
+.project:hover .project-info h3 {
+    color: #789392;
 }
 
-.project-info p {
-    margin-top: 8px;
-    font-size: 15px;
-    opacity: 0.6;
+
+/* ПІДВАЛ */
+
+.site-footer {
+    border-top: 1px solid #C4D6D2;
+    padding: 28px 0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    font-family: 'Manrope', sans-serif;
+    font-size: 11px;
+    line-height: 1.6;
+    color: #789392;
 }
-.hero {
-    position: relative;
-    overflow: hidden;
-}
 
-.hero-decoration {
-    position: absolute;
-    right: 8%;
-    top: 50%;
-    transform: translateY(-50%);
 
-    font-family: "Bodoni Moda", serif;
-    font-size: 220px;
-    font-weight: 400;
-    line-height: 1;
+/* ОКНО ПРОСМОТРА ПРОЕКТА */
 
-    color: transparent;
-    -webkit-text-stroke: 1px rgba(204, 204, 204, 0.25);
-
-    user-select: none;
-    pointer-events: none;
-}
-.hero-logo {
-    position: absolute;
-    right: 10%;
-    top: 50%;
-    transform: translateY(-50%);
-
-    width: 190px;
-    height: auto;
-
-    opacity: 0.75;
-}
 .image-viewer {
     position: fixed;
-    top: 0;
-    left: 0;
-    width: 100%;
-    height: 100%;
-    
-    background-color: rgba(0, 0, 0, 0.85);
-    
+    inset: 0;
+    background: rgba(20, 35, 35, 0.94);
+    z-index: 9999;
     display: flex;
     justify-content: center;
     align-items: center;
-    
-    z-index: 2000;
     padding: 40px;
 }
 
@@ -328,610 +466,138 @@ nav a:hover {
 .close-viewer {
     position: absolute;
     top: 25px;
-    right: 35px;
-    
-    font-family: "Manrope", sans-serif;
-    font-size: 40px;
-    font-weight: 300;
-    
-    color: #cccccc;
+    right: 40px;
+    color: white;
+    font-size: 42px;
     cursor: pointer;
-    
-    transition: 0.3s ease;
 }
 
-.close-viewer:hover {
-    color: #ffffff;
-}
-.skills {
-    padding: 140px 100px;
-}
 
-.skills-heading {
-    display: flex;
-    align-items: baseline;
-    gap: 25px;
-    margin-bottom: 70px;
-}
+/* ПЛАНШЕТЫ */
 
-.skills-heading span {
-    font-family: "Manrope", sans-serif;
-    font-size: 13px;
-    opacity: 0.5;
-}
+@media (min-width: 701px) and (max-width: 1100px) {
 
-.skills-heading h2 {
-    font-size: 48px;
-    font-weight: 500;
-}
-
-.skills-list {
-    border-top: 1px solid rgba(204, 204, 204, 0.25);
-}
-
-.skill {
-    display: grid;
-    grid-template-columns: 80px 1fr;
-    align-items: center;
-    padding: 28px 0;
-    border-bottom: 1px solid rgba(204, 204, 204, 0.25);
-    transition: padding-left 0.3s ease;
-}
-
-.skill span {
-    font-family: "Manrope", sans-serif;
-    font-size: 13px;
-    opacity: 0.45;
-}
-
-.skill h3 {
-    font-family: "Manrope", sans-serif;
-    font-size: 25px;
-    font-weight: 400;
-    margin: 0;
-}
-
-.skill:hover {
-    padding-left: 15px;
-}
-.contacts {
-    padding: 160px 100px;
-    border-top: 1px solid rgba(204, 204, 204, 0.25);
-}
-
-.contacts-top {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    margin-bottom: 100px;
-}
-
-.contacts-top span {
-    font-family: "Manrope", sans-serif;
-    font-size: 13px;
-    opacity: 0.45;
-}
-
-.contacts-top p {
-    font-family: "Manrope", sans-serif;
-    font-size: 13px;
-    letter-spacing: 3px;
-}
-
-.contacts-content h2 {
-    font-size: 72px;
-    font-weight: 400;
-    line-height: 1.05;
-    margin-bottom: 35px;
-}
-
-.contacts-content > p {
-    font-size: 18px;
-    max-width: 500px;
-    margin-bottom: 55px;
-}
-
-.contact-links {
-    display: flex;
-    flex-direction: column;
-    gap: 15px;
-}
-
-.contact-links a {
-    width: max-content;
-    color: #cccccc;
-    font-family: "Manrope", sans-serif;
-    font-size: 22px;
-    text-decoration: none;
-    border-bottom: 1px solid rgba(204, 204, 204, 0.35);
-    padding-bottom: 5px;
-    transition: 0.3s ease;
-}
-.contact-icon {
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    width: 24px;
-    margin-right: 12px;
-    font-family: "Manrope", sans-serif;
-    font-size: 18px;
-    opacity: 0.7;
-}
-
-.contact-links a:hover {
-    opacity: 0.6;
-    padding-left: 8px;
-}
-footer {
-    padding: 35px 100px;
-    border-top: 1px solid rgba(204, 204, 204, 0.2);
-
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-
-    font-family: "Manrope", sans-serif;
-    font-size: 12px;
-    color: #cccccc;
-    opacity: 0.55;
-}
-
-footer p {
-    margin: 0;
-}
-@media (max-width: 768px) {
-    .hero h1,
-    .about h2,
-    .portfolio h2,
-    .skills-heading h2,
-    .contacts-content h2 {
-        font-size: 40px;
+    .portfolio-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 35px 18px;
     }
 
-    /* Общие отступы */
-    .about,
-    .portfolio,
-    .skills,
-    .contacts {
-        padding-left: 30px;
-        padding-right: 30px;
-    }
+}
 
 
-    /* Шапка */
-    header {
-        padding: 25px 30px;
-        flex-direction: column;
-        align-items: flex-start;
-        gap: 25px;
-    }
+/* ТЕЛЕФОНЫ */
 
-    nav {
-        width: 100%;
+@media (max-width: 700px) {
+
+    .page-layout {
         display: flex;
-        flex-wrap: wrap;
-        gap: 12px 20px;
+        flex-direction: column;
     }
 
-    nav a {
-        font-size: 13px;
+    .sidebar {
+        position: static;
+        height: auto;
+        min-height: auto;
+        padding: 30px 22px;
     }
 
-
-    /* Главный экран */
-    .hero {
-    min-height: auto;
-    padding: 200px 30px 90px;
-    display: flex;
-    flex-direction: column;
-    align-items: flex-start;
-    position: relative;
-    }
-
-    .hero-text {
-    width: 100%;
-    max-width: 100%;
-    order: 1;
-    }
-
-    .small-title {
-        font-size: 12px;
-        letter-spacing: 3px;
+    .profile-photo {
+        width: 180px;
         margin-bottom: 20px;
     }
 
-    .hero h1 {
-        font-size: 40px;
-        line-height: 1.08;
-        max-width: 100%;
-        margin-bottom: 25px;
+    .sidebar-section {
+        margin-top: 35px;
     }
 
-    .hero-text > p:not(.small-title) {
-        font-size: 16px;
-        line-height: 1.5;
-        max-width: 100%;
-        margin-bottom: 35px;
+    .main-content {
+        padding: 0 22px;
     }
 
-    .hero-logo {
-    position: static;
-    display: block;
-    width: 120px;
-    max-width: 40%;
-    height: auto;
-    margin: 0 auto 50px;
-    order: -1;
-    transform: none;
+    .site-header {
+        min-height: 75px;
     }
-    
 
+    .logo {
+        font-size: 21px;
+    }
 
-    /* Портфолио */
+    .header-caption {
+        font-size: 8px;
+    }
+
+    .intro {
+        padding: 45px 0 50px;
+    }
+
+    .intro h1 {
+        font-size: 39px;
+    }
+
+    .intro-bottom {
+        gap: 15px;
+    }
+
+    .intro-line {
+        width: 25px;
+    }
+
+    .portfolio-heading h2 {
+        font-size: 32px;
+    }
+
     .portfolio-grid {
         grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 28px 14px;
     }
 
-
-    /* Навички */
-    .skills {
-        padding-top: 100px;
-        padding-bottom: 100px;
+    .project-info h3 {
+        font-size: 11px;
     }
 
-    .skills-heading {
-        gap: 18px;
-        margin-bottom: 50px;
-    }
-
-    .skills-heading h2 {
-        font-size: 40px;
-    }
-
-    .skill {
-        grid-template-columns: 50px 1fr;
-        padding: 25px 0;
-    }
-
-    .skill h3 {
-        font-size: 22px;
-    }
-
-
-    /* Контакти */
-    .contacts {
-        padding-top: 110px;
-        padding-bottom: 90px;
-    }
-
-    .contacts-top {
-        margin-bottom: 40px;
-    }
-
-    .contacts-content {
-        width: 100%;
-    }
-
-    .contacts-content h2 {
-        font-size: 40px;
-        line-height: 1.1;
-        max-width: 100%;
-        margin-bottom: 30px;
-    }
-
-    .contacts-content > p {
-        font-size: 17px;
-        line-height: 1.5;
-        max-width: 100%;
-        margin-bottom: 50px;
-    }
-
-    .contact-links a {
-        font-size: 19px;
-    }
-
-
-    /* Футер */
-    footer {
-        padding: 25px 30px;
+    .site-footer {
         flex-direction: column;
-        align-items: flex-start;
-        gap: 10px;
-    }
-    .about {
-    padding-top: 90px;
-    padding-bottom: 90px;
-}
-
-.about p {
-    font-size: 16px;
-    line-height: 1.6;
-    max-width: 100%;
-    margin-top: 25px;
-}
-.portfolio {
-    padding-top: 90px;
-    padding-bottom: 90px;
-}
-
-.portfolio-grid {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-}
-
-.project-horizontal {
-    grid-column: auto;
-    width: 100%;
-}
-
-.project-image {
-    width: 100%;
-}
-
-.project-info {
-    padding-top: 15px;
-}
-
-.project-info h3 {
-    font-size: 18px;
-    line-height: 1.3;
-}
-.skills {
-    padding-top: 90px;
-    padding-bottom: 90px;
-}
-
-.skills-heading {
-    gap: 18px;
-    margin-bottom: 45px;
-}
-
-.skills-list {
-    width: 100%;
-}
-
-.skill {
-    grid-template-columns: 55px 1fr;
-    padding: 25px 0;
-}
-
-.skill h3 {
-    font-size: 20px;
-    line-height: 1.3;
-}
-.contacts {
-    padding-top: 90px;
-    padding-bottom: 80px;
-}
-
-.contacts-top {
-    margin-bottom: 50px;
-}
-
-.contacts-content h2 {
-    font-size: 40px;
-    line-height: 1.1;
-    margin-bottom: 25px;
-}
-
-.contacts-content > p {
-    font-size: 16px;
-    line-height: 1.5;
-    margin-bottom: 40px;
-}
-
-.contact-links {
-    gap: 15px;
-}
-
-.contact-links a {
-    display: flex;
-    align-items: center;
-    gap: 12px;
-    font-size: 18px;
-}
-footer {
-    padding: 25px 30px;
-    display: flex;
-    flex-direction: column;
-    align-items: flex-start;
-    gap: 8px;
-
-    font-size: 11px;
-    line-height: 1.4;
-}
-
-footer p {
-    margin: 0;
-}
-
-.contact-icon {
-    width: 20px;
-    height: 20px;
-    flex-shrink: 0;
-    color: #ffffff;
-}
-
-.contact-icon rect {
-    fill: none;
-    stroke: #ffffff;
-    stroke-width: 1.5;
-}
-
-.contact-icon path {
-    fill: none;
-    stroke: #ffffff;
-    stroke-width: 1.5;
-    stroke-linecap: round;
-    stroke-linejoin: round;
-}
-
-.telegram-icon path {
-    fill: #ffffff;
-    stroke: none;
-}
-}
-
-/* Планшеты */
-@media (min-width: 769px) and (max-width: 1100px) {
-
-    .hero {
-        min-height: 100vh;
-        display: flex;
-        align-items: flex-start;
-        padding: 250px 50px 100px;
-        position: relative;
-        overflow: hidden;
+        gap: 8px;
     }
 
-    .hero-text {
-        width: 100%;
-        max-width: 700px;
-        position: relative;
-        z-index: 2;
+    .image-viewer {
+        padding: 15px;
     }
 
-    .hero-logo {
-        position: absolute;
-
-        top: 120px;
-        left: 50%;
-
-        width: 120px;
-        height: auto;
-
-        margin: 0;
-        transform: translateX(-50%);
-
-        opacity: 0.75;
-        z-index: 1;
-    }
-
-    .hero-decoration {
-        display: none;
-    }
-}
-/* Планшет — вертикальное положение */
-@media (min-width: 769px) and (max-width: 1100px) and (orientation: portrait) {
-
-    /* Шапка */
-    header {
-        padding: 22px 40px;
-    }
-
-    nav {
-        gap: 20px;
-    }
-
-    nav a {
-        font-size: 14px;
-    }
-
-    /* Главный экран */
-    .hero {
-        min-height: 100vh;
-        padding: 220px 50px 100px;
-    }
-
-    .hero-text {
+    .image-viewer img {
         max-width: 100%;
+        max-height: 85%;
     }
 
-    .hero h1 {
-        font-size: 58px;
-        line-height: 1.08;
-        max-width: 750px;
+    .close-viewer {
+        top: 12px;
+        right: 20px;
     }
 
-    .hero-text > p:not(.small-title) {
-        font-size: 17px;
-        max-width: 600px;
-    }
+}
 
-    .hero-logo {
-        width: 120px;
-        top: 110px;
-    }
 
-    /* Про мене */
-    .about {
-        padding: 100px 50px;
-    }
+/* УЗЬКИЕ ТЕЛЕФОНЫ */
 
-    .about h2 {
-        font-size: 48px;
-    }
-
-    .about p {
-        font-size: 18px;
-        max-width: 750px;
-    }
-
-    /* Портфоліо */
-    .portfolio {
-        padding: 100px 50px;
-    }
-
-    .portfolio h2 {
-        font-size: 48px;
-    }
+@media (max-width: 420px) {
 
     .portfolio-grid {
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-    gap: 35px 20px;
+        grid-template-columns: 1fr;
     }
 
-    .project-horizontal {
-    width: 100%;
-    grid-column: auto;
-    }
-
-    /* Навички */
-    .skills {
-        padding: 110px 50px;
-    }
-
-    .skills-heading h2 {
-        font-size: 48px;
-    }
-
-    .skill {
-        grid-template-columns: 70px 1fr;
-        padding: 26px 0;
-    }
-
-    .skill h3 {
-        font-size: 24px;
-    }
-
-    /* Контакти */
-    .contacts {
-        padding: 120px 50px;
-    }
-
-    .contacts-content h2 {
-        font-size: 58px;
-    }
-
-    .contacts-content > p {
-        font-size: 17px;
-        max-width: 600px;
-    }
-
-    /* Футер */
-    footer {
-        padding: 30px 50px;
-    }
 }
-@media (min-width: 769px) and (max-width: 1100px) {
-    .hero-logo {
-        position: absolute;
-        top: 210px;
-        left: 50%;
-        right: auto;
-        transform: translateX(-50%);
-        width: 120px;
-        height: auto;
-        margin: 0;
-        z-index: 10;
-    }
-}   
+/* АНІМАЦІЯ ПОЯВИ ПРОЄКТІВ */
+
+.project {
+    transition: opacity 0.7s ease, transform 0.7s ease;
+}
+
+.hidden-project {
+    opacity: 0;
+    transform: translateY(25px);
+}
+
+.show-project {
+    opacity: 1;
+    transform: translateY(0);
+}
