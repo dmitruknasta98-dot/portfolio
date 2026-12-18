@@ -1,9 +1,16 @@
-const projectImages = document.querySelectorAll(".project-image img");
+const projectCards = document.querySelectorAll(".project");
 
-projectImages.forEach(image => {
-    image.addEventListener("click", () => {
+// ОТКРЫТИЕ УВЕЛИЧЕННОГО ИЗОБРАЖЕНИЯ
+
+projectCards.forEach(card => {
+    card.addEventListener("click", (event) => {
+        event.preventDefault();
+
+        const image = card.querySelector(".project-image img");
+
+        if (!image) return;
+
         const viewer = document.createElement("div");
-
         viewer.classList.add("image-viewer");
 
         viewer.innerHTML = `
@@ -22,4 +29,23 @@ projectImages.forEach(image => {
             }
         });
     });
+});
+
+
+// АНИМАЦИЯ ПОЯВЛЕНИЯ КАРТОЧЕК
+
+const observer = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+        if (entry.isIntersecting) {
+            entry.target.classList.add("show-project");
+            observer.unobserve(entry.target);
+        }
+    });
+}, {
+    threshold: 0.15
+});
+
+projectCards.forEach(card => {
+    card.classList.add("hidden-project");
+    observer.observe(card);
 });
