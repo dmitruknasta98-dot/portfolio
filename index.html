@@ -2,306 +2,328 @@
 <html lang="uk">
 
 <head>
-
     <meta charset="UTF-8">
-
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
     <title>Портфоліо графічного дизайнера</title>
-    
-<link rel="preconnect" href="https://fonts.googleapis.com">
 
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 
-<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:wght@400;500;600;700&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:wght@400;500;600;700&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+
     <link rel="stylesheet" href="style.css">
-
 </head>
 
 <body>
-<header>
 
-    <a href="#home" class="logo">
-    PORTFOLIO
+<div class="page-layout">
+
+    <!-- ЛІВА БОКОВА ПАНЕЛЬ -->
+    <aside class="sidebar">
+
+        <div class="profile">
+
+    <div class="profile-photo">
+        <img src="images/my-photo.jpg" alt="Портрет Анастасії">
+    </div>
+
+    <h2>Привіт! Я Анастасія</h2>
+
+    <p class="profile-description">
+        Графічна дизайнерка. Створюю сучасний візуальний контент,
+        айдентику та рекламні матеріали.
+    </p>
+
+</div>
+
+
+        <!-- НАВИЧКИ -->
+<section class="sidebar-section skills" id="skills">
+
+    <h3 class="sidebar-title">Вмію працювати з</h3>
+
+    <div class="skills-list">
+
+        <div class="skill">Photoshop</div>
+        <div class="skill">Illustrator</div>
+        <div class="skill">InDesign</div>
+        <div class="skill">Figma</div>
+        <div class="skill">Canva</div>
+        <div class="skill">AI Tools</div>
+
+    </div>
+
+</section>
+
+
+        <!-- КОНТАКТИ -->
+<section class="sidebar-section contacts" id="contacts">
+
+    <h3 class="sidebar-title">Зв'язатися зі мною</h3>
+
+    <div class="contact-links">
+
+        <a href="https://t.me/anastasiia_dmitruk"
+           class="contact-item"
+           target="_blank"
+           rel="noopener noreferrer">
+
+            <span class="contact-label">TELEGRAM</span>
+            <span class="contact-name">@anastasiia_dmitruk</span>
+
+        </a>
+
+        <a href="https://mail.google.com/mail/u/0/?view=cm&fs=1&to=anastasiadmitruk216%40gmail.com"
+   class="contact-item"
+   target="_blank"
+   rel="noopener noreferrer">
+
+    <span class="contact-label">EMAIL</span>
+    <span class="contact-name">anastasiadmitruk216@gmail.com</span>
+
 </a>
 
-    <nav>
-
-        <a href="#home">Головна</a>
-
-        <a href="#about">Про мене</a>
-
-        <a href="#portfolio">Мої роботи</a>
-
-        <a href="#skills">Навички</a>
-
-        <a href="#contacts">Контакти</a>
-
-    </nav>
-
-</header>
-<section id="home" class="hero">
-
-    <div class="hero-text">
-
-        <p class="small-title">
-            ГРАФІЧНИЙ ДИЗАЙНЕР
-        </p>
-
-        <h1>
-            Створюю візуальні рішення,
-            які працюють.
-        </h1>
-
-        <p>
-            Розробляю айдентику, логотипи,
-            упаковку та інші візуальні матеріали.
-        </p>
-
-        <a href="#portfolio" class="button">
-            Переглянути роботи
         </a>
 
     </div>
 
-<img src="images/logo.png" alt="Логотип" class="hero-logo">
+</section>
+    </aside>
+
+
+
+    <!-- ПРАВА ОСНОВНА ЧАСТИНА -->
+    <main class="main-content" id="home">
+
+        <!-- ШАПКА -->
+        <header class="site-header">
+
+            <a href="#home" class="logo">PORTFOLIO</a>
+
+            <span class="header-caption">ГРАФІЧНИЙ ДИЗАЙН</span>
+
+        </header>
+
+
+        <!-- ВСТУПНЕ ОПИСАННЯ -->
+        <section class="intro" id="about">
+
+    <p class="small-title">ПРО МЕНЕ / ABOUT ME</p>
+
+    <h1>
+        Перетворюю ідеї на візуальні рішення
+    </h1>
+
+    <div class="intro-bottom">
+
+        <div class="intro-line"></div>
+
+        <p class="intro-description">
+            Створюю айдентику, логотипи, рекламні матеріали
+            та візуальне оформлення брендів. Поєдную естетику,
+            функціональність і сучасний підхід, приділяючи увагу
+            деталям, композиції та типографіці.
+            Використовую інструменти штучного інтелекту
+            для пошуку ідей і створення візуальних концепцій.
+        </p>
+
+    </div>
 
 </section>
-<section id="about" class="about">
 
-    <h2>Про мене</h2>
+        <!-- ПОРТФОЛІО -->
+        <section class="portfolio" id="portfolio">
 
-    <p>
-        Я графічний дизайнер, який поєднує естетику, функціональність і сучасний підхід до створення візуальних рішень. Працюю над айдентикою, логотипами, рекламними матеріалами та комплексним візуальним оформленням брендів, приділяючи увагу деталям, композиції, типографіці та цілісності образу. Також використовую інструменти штучного інтелекту як частину творчого процесу –  для пошуку та розвитку ідей, створення візуальних концепцій, експериментів і оптимізації робочих процесів. Швидко навчаюся, легко опановую нові інструменти та підходи й прагну постійно розвивати свої професійні навички, щоб знаходити сучасні та ефективні рішення для кожного проєкту.
+        <div class="portfolio-heading">
 
-</section>
-<section id="portfolio" class="portfolio">
-
-     <h2>Мої роботи</h2>
-
-    <div class="portfolio-grid">
-
-    
-
-    </a>
-
-<!-- Проєкт 8 — Тінь -->
-    <a href="#project8-viewer" class="project project-vertical">
-
-        <div class="project-image">
-            <img src="images/project8.jpg" alt="Робота створена за допомогою ШІ та графічного редактора">
-            <span>Переглянути проєкт</span>
-        </div>
-
-        <div class="project-info">
-            <h3>Робота створена за допомогою ШІ та графічного редактора</h3>
-        </div>
-        
-    <!-- Проєкт 2 — Книгарня -->
-    <a href="#project2-viewer" class="project project-vertical">
-
-        <div class="project-image">
-            <img src="images/project2.jpg" alt="Фірмовий стиль книгарні">
-            <span>Переглянути проєкт</span>
-        </div>
-
-        <div class="project-info">
-            <h3>Фірмовий стиль книгарні</h3>
-        </div>
-
-    </a>
-
-
-    <!-- Проєкт 3 — Косметика -->
-    <a href="#project3-viewer" class="project project-vertical">
-
-        <div class="project-image">
-            <img src="images/project3.jpg" alt="Бренд нічної косметики">
-            <span>Переглянути проєкт</span>
-        </div>
-
-        <div class="project-info">
-            <h3>Бренд нічної косметики</h3>
-        </div>
-
-    </a>
-
-
-    <!-- Проєкт 4 — Музична студія -->
-    <a href="#project4-viewer" class="project project-vertical">
-
-        <div class="project-image">
-            <img src="images/project4.jpg" alt="Фірмовий стиль музичної студії">
-            <span>Переглянути проєкт</span>
-        </div>
-
-        <div class="project-info">
-            <h3>Фірмовий стиль музичної студії</h3>
-        </div>
-
-    </a>
-    <!-- Проєкт 9 — Картка товару CeraVe-->
-    <a href="#project1-viewer" class="project project-horizontal">
-
-        <div class="project-image">
-            <img src="images/project9.jpg" alt="Робота сРобота створена за допомогою ШІ та графічного редактора">
-            <span>Переглянути проєкт</span>
-        </div>
-
-        <div class="project-info">
-            <h3>Робота створена за допомогою ШІ та графічного редактора</h3>
-        </div>
-
-        <!-- Проєкт 1 — Вино -->
-    <a href="#project1-viewer" class="project project-horizontal">
-
-        <div class="project-image">
-            <img src="images/project1.jpg" alt="Фірмовий стиль магазину вина">
-            <span>Переглянути проєкт</span>
-        </div>
-
-        <div class="project-info">
-            <h3>Фірмовий стиль магазину вина</h3>
-        </div>
-
-        <!-- Проєкт 6 — Реклама -->
-    <a href="#project1-viewer" class="project project-horizontal">
-
-        <div class="project-image">
-            <img src="images/project6.jpg" alt="Реклама магазину одягу">
-            <span>Переглянути проєкт</span>
-        </div>
-
-        <div class="project-info">
-            <h3>Реклама магазину одягу</h3>
-        </div>
-
-        <!-- Проєкт 7 — Магазин одягу -->
-    <a href="#project1-viewer" class="project project-horizontal">
-
-        <div class="project-image">
-            <img src="images/project7.jpg" alt="Робота сРобота створена за допомогою ШІ та графічного редактора">
-            <span>Переглянути проєкт</span>
-        </div>
-
-        <div class="project-info">
-            <h3>Робота створена за допомогою ШІ та графічного редактора</h3>
-        </div>
-        <!-- Проєкт 9 — Картка товару FOXY-->
-    <a href="#project1-viewer" class="project project-horizontal">
-
-        <div class="project-image">
-            <img src="images/project10.jpg" alt="Робота сРобота створена за допомогою ШІ та графічного редактора">
-            <span>Переглянути проєкт</span>
-        </div>
-
-        <div class="project-info">
-            <h3>Робота створена за допомогою ШІ та графічного редактора</h3>
-        </div>
-
-        <!-- Проєкт 5 — Банер -->
-    <a href="#project5-viewer" class="project project-vertical">
-
-        <div class="project-image">
-            <img src="images/project5.jpg" alt="Рекламний банер">
-            <span>Переглянути проєкт</span>
-        </div>
-
-        <div class="project-info">
-            <h3>Рекламний банер</h3>
-        </div>
-
-
-    </a>
+    <div>
+        <p class="small-title">SELECTED WORKS / 2026</p>
+        <h2>Мої проєкти</h2>
+    </div>
 
 </div>
 
-        
+            <div class="portfolio-grid">
 
-</section>
 
-  <section id="skills" class="skills">
+                <!-- Театр -->
+                <a href="#" class="project project-vertical">
 
-    <div class="skills-heading">
-        <h2>Навички</h2>
-    </div>
+                    <div class="project-image">
+                        <img src="images/project8.jpg"
+                             alt="Робота створена за допомогою ШІ та графічного редактора">
+                        <span>Переглянути проєкт</span>
+                    </div>
 
-    <div class="skills-list">
+                    <div class="project-info">
+                        <h3>Робота створена за допомогою ШІ та графічного редактора</h3>
+                    </div>
 
-        <div class="skill">
-            <span>01</span>
-            <h3>Adobe Photoshop</h3>
-        </div>
+                </a>
 
-        <div class="skill">
-            <span>02</span>
-            <h3>Adobe Illustrator</h3>
-        </div>
 
-        <div class="skill">
-            <span>03</span>
-            <h3>Adobe InDesign</h3>
-        </div>
-        <div class="skill">
-            <span>04</span>
-            <h3>Figma</h3>
-        </div>
-        <div class="skill">
-            <span>05</span>
-            <h3>Canva</h3>
-        </div>
-        <div class="skill">
-            <span>06</span>
-            <h3>ШІ-інструменти</h3>
-        </div>
+                <!-- Книгарня -->
+                <a href="#" class="project project-vertical">
 
-    </div>
+                    <div class="project-image">
+                        <img src="images/project2.jpg"
+                             alt="Фірмовий стиль книгарні">
+                        <span>Переглянути проєкт</span>
+                    </div>
 
-    </section>
-     <section id="contacts" class="contacts">
+                    <div class="project-info">
+                        <h3>Фірмовий стиль книгарні</h3>
+                    </div>
 
-          <div class="contacts-top">
-        <p>КОНТАКТИ</p>
-    </div>
+                </a>
 
-    <div class="contacts-content">
 
-        <h2>Готова до нових<br>проєктів</h2>
+                <!-- Selva -->
+                <a href="#" class="project project-vertical">
 
-        <p>
-            Відкрита до співпраці та нових творчих проєктів.
-        </p>
+                    <div class="project-image">
+                        <img src="images/project3.jpg"
+                             alt="Бренд нічної косметики">
+                        <span>Переглянути проєкт</span>
+                    </div>
 
-        <div class="contact-links">
+                    <div class="project-info">
+                        <h3>Бренд нічної косметики</h3>
+                    </div>
 
-            <a href="https://mail.google.com/mail/u/0/?view=cm&amp;fs=1&amp;to=anastasiadmitruk216%40gmail.com" target="_blank" rel="noopener noreferrer">
-    <svg class="contact-icon" viewBox="0 0 24 24" aria-hidden="true">
-        <rect x="3" y="5" width="18" height="14" rx="1"></rect>
-        <path d="M3 6l9 8 9-8"></path>
-    </svg>
-    <span>anastasiadmitruk216@gmail.com</span>
-</a>
-    <a href="https://t.me/anastasiia_dmitruk" target="_blank">
-        <svg class="contact-icon telegram-icon" viewBox="0 0 24 24" aria-hidden="true">
-            <path d="M21.5 3.5 18.2 20c-.25 1.15-.92 1.43-1.87.89l-5.2-3.83-2.51 2.42c-.28.28-.52.52-1.07.52l.38-5.3 9.66-8.73c.42-.38-.09-.59-.65-.21L5 12.99.02 11.43c-1.08-.34-1.1-1.08.23-1.6L19.7 3.1c.9-.33 1.68.21 1.8.4Z"></path>
-        </svg>
-        <span>@anastasiia_dmitruk</span>
-    </a>
+                </a>
 
-        </div>
 
-    </div>
+                <!-- Музична студія "Ритм" -->
+                <a href="#" class="project project-vertical">
 
-    </section>
-      <footer>
+                    <div class="project-image">
+                        <img src="images/project4.jpg"
+                             alt="Фірмовий стиль музичної студії">
+                        <span>Переглянути проєкт</span>
+                    </div>
 
-        <p>© 2026 Портфоліо графічного дизайнера</p>
+                    <div class="project-info">
+                        <h3>Фірмовий стиль музичної студії</h3>
+                    </div>
 
-        <p>Створено з любов'ю до дизайну</p>
+                </a>
 
-    </footer>
+                <!-- Реклама магазину квітів -->
+                <a href="#" class="project project-vertical">
+
+                    <div class="project-image">
+                        <img src="images/project5.jpg"
+                             alt="Рекламний банер">
+                        <span>Переглянути проєкт</span>
+                    </div>
+
+                    <div class="project-info">
+                        <h3>Рекламний банер</h3>
+                    </div>
+
+                </a>
+
+                <!-- CeraVe -->
+                <a href="#" class="project project-horizontal">
+
+                    <div class="project-image">
+                        <img src="images/project9.jpg"
+                             alt="Картки товару CeraVe">
+                        <span>Переглянути проєкт</span>
+                    </div>
+
+                    <div class="project-info">
+                        <h3>Картки товару</h3>
+                    </div>
+
+                </a>
+
+
+                <!-- Магазин вина -->
+                <a href="#" class="project project-horizontal">
+
+                    <div class="project-image">
+                        <img src="images/project1.jpg"
+                             alt="Фірмовий стиль магазину вина">
+                        <span>Переглянути проєкт</span>
+                    </div>
+
+                    <div class="project-info">
+                        <h3>Фірмовий стиль магазину вина</h3>
+                    </div>
+
+                </a>
+
+
+                <!-- Реклама Lumen -->
+                <a href="#" class="project project-horizontal">
+
+                    <div class="project-image">
+                        <img src="images/project6.jpg"
+                             alt="Реклама магазину одягу">
+                        <span>Переглянути проєкт</span>
+                    </div>
+
+                    <div class="project-info">
+                        <h3>Реклама магазину одягу</h3>
+                    </div>
+
+                </a>
+
+
+                <!-- Реклама Be bold -->
+                <a href="#" class="project project-horizontal">
+
+                    <div class="project-image">
+                        <img src="images/project7.jpg"
+                             alt="Робота створена за допомогою ШІ та графічного редактора">
+                        <span>Переглянути проєкт</span>
+                    </div>
+
+                    <div class="project-info">
+                        <h3>Графічний дизайн</h3>
+                    </div>
+
+                </a>
+
+
+                <!-- Картка товару м'якої іграшки -->
+                <a href="#" class="project project-horizontal">
+
+                    <div class="project-image">
+                        <img src="images/project10.jpg"
+                             alt="Картки товару FOXY">
+                        <span>Переглянути проєкт</span>
+                    </div>
+
+                    <div class="project-info">
+                        <h3>Картки товару FOXY</h3>
+                    </div>
+
+                </a>
+
+            </div>
+
+        </section>
+
+
+        <!-- ПІДВАЛ -->
+        <footer class="site-footer">
+
+            <p>© 2026 Портфоліо графічного дизайнера</p>
+
+            <p>Створено з любов'ю до дизайну</p>
+
+        </footer>
+
+    </main>
+
+</div>
+
+
 <script src="script.js"></script>
 
 </body>
-
 </html>
